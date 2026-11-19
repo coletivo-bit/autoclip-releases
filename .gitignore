@@ -1,0 +1,2 @@
+# Release assets are uploaded to GitHub Releases, never committed.
+dist-*/
