@@ -55,7 +55,7 @@ distribuído sob a licença MIT. Os instaladores incluem ou baixam:
 | Componente | Como chega ao usuário | Licença |
 |---|---|---|
 | AutoClip (projeto original e este fork) | incluído | MIT |
-| [FFmpeg](https://ffmpeg.org) (build estática de [BtbN/FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds), com libx264 e libass) | incluído | GPL v3 — ver abaixo |
+| [FFmpeg](https://ffmpeg.org) (build estática de [FFmpeg-Builds](https://github.com/FFmpeg-Builds/FFmpeg-Builds), com libx264 e libass) | incluído | GPL v3 — ver abaixo |
 | [llama.cpp](https://github.com/ggml-org/llama.cpp) | incluído | MIT |
 | Python e bibliotecas Python | incluído | licenças de cada projeto |
 | [Qwen3](https://huggingface.co/Qwen) 4B Instruct / 1.7B (GGUF) | baixado na 1ª execução | Apache-2.0 |
@@ -67,12 +67,8 @@ distribuído sob a licença MIT. Os instaladores incluem ou baixam:
 O FFmpeg incluído nos instaladores é distribuído sob a GPL v3, cujo texto acompanha os binários
 (`ffmpeg/LICENSE.txt` dentro do aplicativo). **Cada release traz, entre os arquivos para download,
 o código-fonte do FFmpeg incluído e os scripts usados para compilá-lo**
-(`ffmpeg-*-source.tar.gz` e `ffmpeg-builds-*-scripts.tar.gz`). Na versão 0.1.0, também disponíveis
-nos repositórios originais:
-
-- FFmpeg `n8.1.3-35-gf1acb0a266`: <https://github.com/FFmpeg/FFmpeg/tree/f1acb0a266>
-- Scripts de build usados (BtbN, `autobuild-2026-11-17-12-40`):
-  <https://github.com/BtbN/FFmpeg-Builds/tree/autobuild-2026-11-17-12-40>
+(`ffmpeg-*-source.tar.gz` e `ffmpeg-builds-*-scripts.tar.gz`). Quando Linux e Windows de uma
+mesma versão trazem builds diferentes do FFmpeg, a release traz o código-fonte de cada uma.
 
 As notas de cada release indicam a versão do FFmpeg incluída.
 
